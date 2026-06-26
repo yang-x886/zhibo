@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">直播AI助手</string>
+    <string name="accessibility_desc">用于读取抖音直播间评论文字，帮助主播更好地与观众互动。此服务仅读取文字，不执行任何自动化操作。</string>
+</resources>
